@@ -1,0 +1,29 @@
+/*
+ Localizable.strings
+ KeyboardKit
+ 
+ Created by Daniel Saidi on 2022-01-10.
+ Copyright © 2022 Daniel Saidi. All rights reserved.
+ */
+
+"locale" = "hu";
+
+"capsLock" = "";
+"continue" = "continue";
+"done" = "Kész";
+"emergencyCall" = "Emergency Call";
+"go" = "Ugrás";
+"join" = "join";
+"next" = "next";
+"ok" = "OK";
+"return" = "Return";
+"route" = "route";
+"search" = "Keresés";
+"searchEmoji" = "Emoji keresése";
+"send" = "send";
+"space" = "Szóköz";
+"switcherAlphabetic" = "ABC";
+"switcherNumeric" = "123";
+"switcherSymbolic" = "#+=";
+
+// For emoji localization, copy & translate the English list.

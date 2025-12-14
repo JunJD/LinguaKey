@@ -1,0 +1,27 @@
+/*
+ Localizable.strings
+ KeyboardKit
+ 
+ Created by Daniel Saidi on 2022-01-03.
+ Copyright © 2022 Daniel Saidi. All rights reserved.
+ */
+
+"locale" = "ar";
+
+"continue" = "continue";
+"done" = "تم";
+"emergencyCall" = "Emergency Call";
+"go" = "اذهـب";
+"join" = "join";
+"next" = "next";
+"ok" = "OK";
+"return" = "↳";
+"route" = "route";
+"search" = "بحث";
+"searchEmoji" = "البحث عن الرموز التعبيرية";
+"space" = "مسافة";
+"switcherAlphabetic" = "ا‌ب‌ج";
+"switcherNumeric" = "١٢٣";
+"switcherSymbolic" = "#+=";
+
+// For emoji localization, copy & translate the English list.

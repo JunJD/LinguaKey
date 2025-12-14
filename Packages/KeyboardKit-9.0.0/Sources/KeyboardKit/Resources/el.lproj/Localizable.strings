@@ -1,0 +1,29 @@
+/*
+ Localizable.strings
+ KeyboardKit
+ 
+ Created by Daniel Saidi on 2022-01-10.
+ Copyright © 2022 Daniel Saidi. All rights reserved.
+ */
+
+"locale" = "el";
+
+"capsLock" = "";
+"continue" = "continue";
+"done" = "done";
+"emergencyCall" = "Emergency Call";
+"go" = "Μετάβαση";
+"join" = "join";
+"next" = "next";
+"ok" = "OK";
+"return" = "↵";
+"route" = "route";
+"search" = "Εύρεση";
+"searchEmoji" = "Αναζήτηση Emoji";
+"send" = "send";
+"space" = "διάστημα";
+"switcherAlphabetic" = "ABΓ";
+"switcherNumeric" = "123";
+"switcherSymbolic" = "#+=";
+
+// For emoji localization, copy & translate the English list.

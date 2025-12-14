@@ -1,0 +1,29 @@
+/*
+  Localizable.strings
+  KeyboardKit
+
+  Created by Ardavan Kalhori on 2021-12-03.
+  Copyright © 2021 Ardavan Kalhori. All rights reserved.
+  */
+
+"locale" = "fa";
+
+"capsLock" = "";
+"continue" = "continue";
+"done" = "انجام شد";
+"emergencyCall" = "Emergency Call";
+"go" = "برو";
+"join" = "join";
+"next" = "next";
+"ok" = "OK";
+"return" = "↳";
+"route" = "route";
+"search" = "جستجو";
+"searchEmoji" = "جستجوی ایموجی";
+"send" = "send";
+"space" = "فاصله";
+"switcherAlphabetic" = "ا‌ب‌ج";
+"switcherNumeric" = "۱۲۳";
+"switcherSymbolic" = "#+=";
+
+// For emoji localization, copy & translate the English list.

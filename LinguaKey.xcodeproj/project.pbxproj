@@ -10,6 +10,8 @@
 		FE8A7DE02EEE932A004E0C3C /* Lingua.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = FE8A7DD92EEE932A004E0C3C /* Lingua.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		FEA100042FFF000000000004 /* Shared in Frameworks */ = {isa = PBXBuildFile; productRef = FEA100022FFF000000000002 /* Shared */; };
 		FEA100052FFF000000000005 /* Shared in Frameworks */ = {isa = PBXBuildFile; productRef = FEA100032FFF000000000003 /* Shared */; };
+		FEA2B0012FFF000000000001 /* KeyboardKit in Frameworks */ = {isa = PBXBuildFile; productRef = FEA2B0032FFF000000000003 /* KeyboardKit */; };
+		FEA2B0022FFF000000000002 /* KeyboardKit in Frameworks */ = {isa = PBXBuildFile; productRef = FEA2B0042FFF000000000004 /* KeyboardKit */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -99,6 +101,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				FEA100042FFF000000000004 /* Shared in Frameworks */,
+				FEA2B0012FFF000000000001 /* KeyboardKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -121,6 +124,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				FEA100052FFF000000000005 /* Shared in Frameworks */,
+				FEA2B0022FFF000000000002 /* KeyboardKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -172,6 +176,7 @@
 			name = LinguaKey;
 			packageProductDependencies = (
 				FEA100022FFF000000000002 /* Shared */,
+				FEA2B0032FFF000000000003 /* KeyboardKit */,
 			);
 			productName = LinguaKey;
 			productReference = FE8A7DA62EEE8FF1004E0C3C /* LinguaKey.app */;
@@ -241,6 +246,7 @@
 			name = Lingua;
 			packageProductDependencies = (
 				FEA100032FFF000000000003 /* Shared */,
+				FEA2B0042FFF000000000004 /* KeyboardKit */,
 			);
 			productName = Lingua;
 			productReference = FE8A7DD92EEE932A004E0C3C /* Lingua.appex */;
@@ -282,7 +288,8 @@
 			mainGroup = FE8A7D9D2EEE8FF1004E0C3C;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				FEA100012FFF000000000001 /* XCRemoteSwiftPackageReference "" */,
+				FEA100012FFF000000000001 /* XCLocalSwiftPackageReference "Shared" */,
+				FEA2B0002FFF000000000000 /* XCLocalSwiftPackageReference "Packages/KeyboardKit-9.0.0" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = FE8A7DA72EEE8FF1004E0C3C /* Products */;
@@ -430,7 +437,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -487,7 +494,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
@@ -502,16 +509,21 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = LinguaKey/LinguaKey.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"LinguaKey/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "译学键盘";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.1;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -530,16 +542,21 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = LinguaKey/LinguaKey.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"LinguaKey/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "译学键盘";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.1;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -560,7 +577,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = ios.dingjunjie.LinguaKeyTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -578,7 +595,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = ios.dingjunjie.LinguaKeyTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -624,12 +641,15 @@
 		FE8A7DE32EEE932A004E0C3C /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Lingua/Lingua.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Lingua/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = Lingua;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.1;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -648,12 +668,15 @@
 		FE8A7DE42EEE932A004E0C3C /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Lingua/Lingua.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Lingua/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = Lingua;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.1;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -720,22 +743,36 @@
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
-		FEA100012FFF000000000001 /* XCLocalSwiftPackageReference */ = {
+		FEA100012FFF000000000001 /* XCLocalSwiftPackageReference "Shared" */ = {
 			isa = XCLocalSwiftPackageReference;
 			relativePath = Shared;
+		};
+		FEA2B0002FFF000000000000 /* XCLocalSwiftPackageReference "Packages/KeyboardKit-9.0.0" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "Packages/KeyboardKit-9.0.0";
 		};
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
 		FEA100022FFF000000000002 /* Shared */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = FEA100012FFF000000000001 /* XCLocalSwiftPackageReference */;
+			package = FEA100012FFF000000000001 /* XCLocalSwiftPackageReference "Shared" */;
 			productName = Shared;
 		};
 		FEA100032FFF000000000003 /* Shared */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = FEA100012FFF000000000001 /* XCLocalSwiftPackageReference */;
+			package = FEA100012FFF000000000001 /* XCLocalSwiftPackageReference "Shared" */;
 			productName = Shared;
+		};
+		FEA2B0032FFF000000000003 /* KeyboardKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FEA2B0002FFF000000000000 /* XCLocalSwiftPackageReference "Packages/KeyboardKit-9.0.0" */;
+			productName = KeyboardKit;
+		};
+		FEA2B0042FFF000000000004 /* KeyboardKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FEA2B0002FFF000000000000 /* XCLocalSwiftPackageReference "Packages/KeyboardKit-9.0.0" */;
+			productName = KeyboardKit;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

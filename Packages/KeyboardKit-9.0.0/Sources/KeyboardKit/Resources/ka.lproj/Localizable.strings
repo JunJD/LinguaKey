@@ -1,0 +1,29 @@
+/*
+ Localizable.strings
+ KeyboardKit
+ 
+ Created by Daniel Saidi on 2022-01-20.
+ Copyright © 2022 Daniel Saidi. All rights reserved.
+ */
+
+"locale" = "ka";
+
+"capsLock" = "";
+"continue" = "continue";
+"done" = "მზადაა";
+"emergencyCall" = "Emergency Call";
+"go" = "გადასვლა";
+"join" = "join";
+"next" = "next";
+"ok" = "OK";
+"return" = "შეყვანა";
+"route" = "route";
+"search" = "ძიება";
+"searchEmoji" = "ემოჯის ძიება";
+"send" = "send";
+"space" = "ჰარი";
+"switcherAlphabetic" = "ა";
+"switcherNumeric" = "123";
+"switcherSymbolic" = "#+=";
+
+// For emoji localization, copy & translate the English list.

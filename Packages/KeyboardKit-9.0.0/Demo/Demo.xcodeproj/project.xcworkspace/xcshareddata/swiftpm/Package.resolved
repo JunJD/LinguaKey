@@ -1,0 +1,15 @@
+{
+  "originHash" : "22964a358f199a59ad16018a19f61c1a4d898478575a8b59a7883eda0dd9d62b",
+  "pins" : [
+    {
+      "identity" : "keyboardkitpro",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/KeyboardKit/KeyboardKitPro.git",
+      "state" : {
+        "branch" : "9.0.0-rc.6",
+        "revision" : "ded1e4bad58e09f9207b537aea543208475c0e27"
+      }
+    }
+  ],
+  "version" : 3
+}

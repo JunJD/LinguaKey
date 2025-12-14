@@ -6,11 +6,18 @@
 //
 
 import SwiftUI
+import Shared
 struct ContentView: View {
     var body: some View {
         NavigationStack {
-            TranslatorDemoView()
-                .navigationTitle("译学键盘 Demo")
+            List {
+                Section("设置") {
+                    NavigationLink("键盘与翻译设置") {
+                        SettingsView()
+                    }
+                }
+            }
+            .navigationTitle("译学键盘 Demo")
         }
     }
 }

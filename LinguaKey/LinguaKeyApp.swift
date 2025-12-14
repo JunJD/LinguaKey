@@ -6,27 +6,16 @@
 //
 
 import SwiftUI
-import SwiftData
+import Shared
 
 @main
 struct LinguaKeyApp: App {
-    var sharedModelContainer: ModelContainer = {
-        let schema = Schema([
-            Item.self,
-        ])
-        let modelConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
-
-        do {
-            return try ModelContainer(for: schema, configurations: [modelConfiguration])
-        } catch {
-            fatalError("Could not create ModelContainer: \(error)")
-        }
-    }()
-
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            // 在主 App 启动时配置 App Group，确保与扩展共享偏好
+            // TODO: 将 appGroupId 替换为真实 ID，并在两个 Target 的 Capabilities 中开启
+            LKPreferences.configure(appGroupId: "group.dingjunjie.linguakey")
+            return ContentView()
         }
-        .modelContainer(sharedModelContainer)
     }
 }

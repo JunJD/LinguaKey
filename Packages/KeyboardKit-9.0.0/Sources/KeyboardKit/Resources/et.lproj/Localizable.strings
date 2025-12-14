@@ -1,0 +1,29 @@
+/*
+ Localizable.strings
+ KeyboardKit
+ 
+ Created by Daniel Saidi on 2021-10-17.
+ Copyright © 2021-2024 Daniel Saidi. All rights reserved.
+ */
+
+"locale" = "et";
+
+"capsLock" = "";
+"continue" = "continue";
+"done" = "Valmis";
+"emergencyCall" = "Emergency Call";
+"go" = "Mine";
+"join" = "join";
+"next" = "next";
+"ok" = "OK";
+"return" = "Sisestus";
+"route" = "route";
+"search" = "Otsi";
+"searchEmoji" = "Otsi Emojisid";
+"send" = "send";
+"space" = "Tühik";
+"switcherAlphabetic" = "ABC";
+"switcherNumeric" = "123";
+"switcherSymbolic" = "#+=";
+
+// For emoji localization, copy & translate the English list.

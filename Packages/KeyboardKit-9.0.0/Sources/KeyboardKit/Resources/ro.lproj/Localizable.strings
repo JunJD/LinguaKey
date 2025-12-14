@@ -1,0 +1,29 @@
+/*
+ Localizable.strings
+ KeyboardKit
+ 
+ Created by Daniel Saidi on 2021-02-15.
+ Copyright © 2021-2024 Daniel Saidi. All rights reserved.
+ */
+
+"locale" = "ro";
+
+"capsLock" = "";
+"continue" = "continue";
+"done" = "OK";
+"emergencyCall" = "Emergency Call";
+"go" = "Acces";
+"join" = "join";
+"next" = "next";
+"ok" = "OK";
+"return" = "↵";
+"route" = "route";
+"search" = "Căutare";
+"searchEmoji" = "Caută Emoji";
+"send" = "send";
+"space" = "Spațiu";
+"switcherAlphabetic" = "ABC";
+"switcherNumeric" = "123";
+"switcherSymbolic" = "#+=";
+
+// For emoji localization, copy & translate the English list.
